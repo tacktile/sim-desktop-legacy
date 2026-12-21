@@ -1,1 +1,1 @@
-# sim-desktop-legacy.
+# sim-desktop-legacy
